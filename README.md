@@ -29,6 +29,7 @@ export component Home() {
 ### Default Props
 
 Every icon component accepts optional props with Lucide defaults:
+
 - `size int = 24`
 - `color string = "currentColor"`
 - `strokeWidth int = 2`
