@@ -1,7 +1,6 @@
 pkg {
-    name    -> "icons"
-    version -> "0.1.0"
-    entry   -> "./index.gox"
+    name  -> "icons"
+    entry -> "./index.gox"
 }
 
 map {

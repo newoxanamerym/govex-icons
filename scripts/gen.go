@@ -30,7 +30,6 @@ type svgNode struct {
 func main() {
 	srcDir := flag.String("src", "", "Path to directory containing Lucide .svg files")
 	outDir := flag.String("out", ".", "Output directory for govex-icons package")
-	version := flag.String("version", "0.1.0", "Package version for _mod.gox")
 	limit := flag.Int("limit", 0, "Optional max number of icons to generate (0 = all)")
 	flag.Parse()
 
@@ -43,7 +42,7 @@ func main() {
 		icons = icons[:*limit]
 	}
 
-	if err := generatePackage(*outDir, *version, icons); err != nil {
+	if err := generatePackage(*outDir, icons); err != nil {
 		fmt.Fprintf(os.Stderr, "govex-icons write error: %v\n", err)
 		os.Exit(1)
 	}
@@ -125,7 +124,7 @@ func loadSVGs(srcDir string) ([]iconSVG, error) {
 	return out, nil
 }
 
-func generatePackage(outDir, version string, icons []iconSVG) error {
+func generatePackage(outDir string, icons []iconSVG) error {
 	iconsDir := filepath.Join(outDir, "src", "icons")
 	if err := os.MkdirAll(iconsDir, 0o755); err != nil {
 		return err
@@ -180,7 +179,7 @@ export component %s(size int = 24, color string = "currentColor", strokeWidth in
 	}
 
 	var modBuf bytes.Buffer
-	fmt.Fprintf(&modBuf, "pkg {\n    name    -> \"icons\"\n    version -> %q\n    entry   -> \"./index.gox\"\n}\n\nmap {\n    svg -> \"./src/icons/\"\n}\n", version)
+	modBuf.WriteString("pkg {\n    name  -> \"icons\"\n    entry -> \"./index.gox\"\n}\n\nmap {\n    svg -> \"./src/icons/\"\n}\n")
 	if err := os.WriteFile(filepath.Join(outDir, "_mod.gox"), modBuf.Bytes(), 0o644); err != nil {
 		return err
 	}
