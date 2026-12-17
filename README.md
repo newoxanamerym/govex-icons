@@ -1,4 +1,5 @@
-# Govex Icons Pack 
+# Govex Icons Pack
 
 # CREDIT
-lucide react
+
+[lucide react](https://github.com/lucide-icons/lucide)
