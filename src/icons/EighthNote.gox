@@ -1,0 +1,21 @@
+mod svg
+
+export component EighthNote(size int = 24, color string = "currentColor", strokeWidth int = 2) {
+    return (
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width={size}
+            height={size}
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke={color}
+            stroke-width={strokeWidth}
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+        >
+            <path d="m19 6-5.2-3.9a.5.5 0 0 0-.8.4V18" />
+            <circle cx="9" cy="18" r="4" />
+        </svg>
+    )
+}

@@ -1,0 +1,23 @@
+mod svg
+
+export component FaceNeutral(size int = 24, color string = "currentColor", strokeWidth int = 2) {
+    return (
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width={size}
+            height={size}
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke={color}
+            stroke-width={strokeWidth}
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+        >
+            <path d="M15 10V9" />
+            <path d="M8 16h8" />
+            <path d="M9 10V9" />
+            <circle cx="12" cy="12" r="10" />
+        </svg>
+    )
+}

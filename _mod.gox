@@ -1,0 +1,9 @@
+pkg {
+    name    -> "icons"
+    version -> "0.1.0"
+    entry   -> "./index.gox"
+}
+
+map {
+    svg -> "./src/icons/"
+}

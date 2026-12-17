@@ -3,4 +3,5 @@ map {
     root    -> "./_app.gox"
     layouts -> "./core/layouts/"
     pages   -> "./core/pages/"
+    icons   -> "./.gox/pkg/govex-icons@0.1.0/"
 }

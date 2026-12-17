@@ -1,0 +1,27 @@
+mod svg
+
+export component Sunset(size int = 24, color string = "currentColor", strokeWidth int = 2) {
+    return (
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width={size}
+            height={size}
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke={color}
+            stroke-width={strokeWidth}
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+        >
+            <path d="M12 9V3" />
+            <path d="m15 6-3 3-3-3" />
+            <path d="M16 17a4 4 0 0 0-8 0" />
+            <path d="m19.07 9.93-1.41 1.41" />
+            <path d="M2 17h2" />
+            <path d="M20 17h2" />
+            <path d="M22 21H2" />
+            <path d="m4.93 9.93 1.41 1.41" />
+        </svg>
+    )
+}

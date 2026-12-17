@@ -1,0 +1,27 @@
+mod svg
+
+export component VectorSquare(size int = 24, color string = "currentColor", strokeWidth int = 2) {
+    return (
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width={size}
+            height={size}
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke={color}
+            stroke-width={strokeWidth}
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+        >
+            <path d="M17.055 4.533a24 24 0 0 0-10.11 0" />
+            <path d="M19.467 17.055a24 24 0 0 0 0-10.11" />
+            <path d="M4.533 6.945a24 24 0 0 0 0 10.11" />
+            <path d="M6.945 19.467a24 24 0 0 0 10.11 0" />
+            <circle cx="19" cy="19" r="2" />
+            <circle cx="19" cy="5" r="2" />
+            <circle cx="5" cy="19" r="2" />
+            <circle cx="5" cy="5" r="2" />
+        </svg>
+    )
+}

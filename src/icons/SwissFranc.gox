@@ -1,0 +1,22 @@
+mod svg
+
+export component SwissFranc(size int = 24, color string = "currentColor", strokeWidth int = 2) {
+    return (
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width={size}
+            height={size}
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke={color}
+            stroke-width={strokeWidth}
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+        >
+            <path d="M10 10h7" />
+            <path d="M10 20V5a1 1 0 0 1 1-1h7" />
+            <path d="M6 16h9" />
+        </svg>
+    )
+}

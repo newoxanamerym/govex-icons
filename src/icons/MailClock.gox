@@ -1,0 +1,24 @@
+mod svg
+
+export component MailClock(size int = 24, color string = "currentColor", strokeWidth int = 2) {
+    return (
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width={size}
+            height={size}
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke={color}
+            stroke-width={strokeWidth}
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+        >
+            <path d="M17 15.5v1.7l1 .625" />
+            <path d="m22 7-2.244 1.43" />
+            <path d="M22 9.516V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4.512" />
+            <path d="M9.62 11.848 2 7" />
+            <circle cx="17" cy="17" r="5" />
+        </svg>
+    )
+}

@@ -1,0 +1,23 @@
+mod svg
+
+export component UserExclamationPoint(size int = 24, color string = "currentColor", strokeWidth int = 2) {
+    return (
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width={size}
+            height={size}
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke={color}
+            stroke-width={strokeWidth}
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+        >
+            <path d="M15 15H9a4 4 0 0 0-4 4v2" />
+            <path d="M18.988 13v4" />
+            <path d="M18.988 21h.01" />
+            <circle cx="12" cy="7" r="4" />
+        </svg>
+    )
+}

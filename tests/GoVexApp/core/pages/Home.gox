@@ -5,13 +5,15 @@ import (
     "govexapp/core/theme"
 )
 
+from "icons" use { Activity, AlarmClock }
+
 export component Home(nav *router.Nav) {
     nav.SetTitle("Home")
     state count = 0
 
     return (
         <section style={theme.Card}>
-            <h1>Welcome to GoVexApp</h1>
+            <h1><Activity /> Welcome to GoVexApp <AlarmClock size={32} color="#2563eb" /></h1>
             <p>Fullstack Go-First UI compiled with Vex. Edit <code>core/pages/Home.gox</code> or customize <code>core/theme/styles.go</code>.</p>
             <div style={theme.Row}>
                 <button type="button" style={theme.Btn} onClick={() => count--}>-1</button>

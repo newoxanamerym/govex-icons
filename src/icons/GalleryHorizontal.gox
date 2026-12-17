@@ -1,0 +1,22 @@
+mod svg
+
+export component GalleryHorizontal(size int = 24, color string = "currentColor", strokeWidth int = 2) {
+    return (
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width={size}
+            height={size}
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke={color}
+            stroke-width={strokeWidth}
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+        >
+            <path d="M2 3v18" />
+            <rect width="12" height="18" x="6" y="3" rx="2" />
+            <path d="M22 3v18" />
+        </svg>
+    )
+}

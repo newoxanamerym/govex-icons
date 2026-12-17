@@ -1,0 +1,22 @@
+mod svg
+
+export component ClockCheck(size int = 24, color string = "currentColor", strokeWidth int = 2) {
+    return (
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width={size}
+            height={size}
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke={color}
+            stroke-width={strokeWidth}
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+        >
+            <path d="M21.95 13a10 10 0 1 0-8.685 8.92" />
+            <path d="M12 6v6l4 2" />
+            <path d="m16 19 2 2 4-4" />
+        </svg>
+    )
+}

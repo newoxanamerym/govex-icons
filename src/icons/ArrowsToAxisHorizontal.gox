@@ -1,0 +1,24 @@
+mod svg
+
+export component ArrowsToAxisHorizontal(size int = 24, color string = "currentColor", strokeWidth int = 2) {
+    return (
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width={size}
+            height={size}
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke={color}
+            stroke-width={strokeWidth}
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+        >
+            <path d="M12 22v-6" />
+            <path d="M12 8V2" />
+            <path d="m15 19-3-3-3 3" />
+            <path d="m15 5-3 3-3-3" />
+            <path d="M22 12H2" />
+        </svg>
+    )
+}

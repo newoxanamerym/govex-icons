@@ -1,0 +1,23 @@
+mod svg
+
+export component Tombstone(size int = 24, color string = "currentColor", strokeWidth int = 2) {
+    return (
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width={size}
+            height={size}
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke={color}
+            stroke-width={strokeWidth}
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+        >
+            <path d="M11 10h2" />
+            <path d="M19 21V10a7 7 0 0 0-14 0v11" />
+            <path d="M2 21h20" />
+            <path d="M9 14h6" />
+        </svg>
+    )
+}
