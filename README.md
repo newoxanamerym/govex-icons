@@ -5,7 +5,9 @@
 ## Install
 
 ```sh
-govex add github.com/newoxanamerym/govex-icons@v0.1.0
+govex add github.com/newoxanamerym/govex-icons@latest # for latest version
+# or
+govex add github.com/newoxanamerym/govex-icons@v0.1.0 # for specific version
 ```
 
 ## Usage
