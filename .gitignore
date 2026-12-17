@@ -1,3 +1,2 @@
 .gox/
-dist/
-*.exe
+tests/
