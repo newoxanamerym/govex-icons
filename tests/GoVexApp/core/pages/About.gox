@@ -1,0 +1,19 @@
+mod pages
+
+import (
+    "govex/router"
+    "govexapp/core/theme"
+)
+
+export component About(nav *router.Nav) {
+    nav.SetTitle("About")
+
+    return (
+        <section style={theme.Card}>
+            <h1>About GoVexApp</h1>
+            <p>Current route: <code>{nav.Path()}</code></p>
+            <p>Routes and HTML metadata are configured in <code>_app.gox</code>.</p>
+            <router.Link to="/">Back home</router.Link>
+        </section>
+    )
+}

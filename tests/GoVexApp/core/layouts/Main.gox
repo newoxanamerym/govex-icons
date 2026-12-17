@@ -1,0 +1,24 @@
+mod layouts
+
+import (
+    "govex/router"
+    "govexapp/core/theme"
+)
+
+export component Main() {
+    return (
+        <div style={theme.Shell}>
+            <header style={theme.Header}>
+                <router.Link to="/" style={theme.Brand}>GoVexApp</router.Link>
+                <nav style={theme.Nav}>
+                    <router.Link to="/" style={theme.Link} activeStyle={theme.ActiveLink}>Home</router.Link>
+                    <router.Link to="/about" style={theme.Link} activeStyle={theme.ActiveLink}>About</router.Link>
+                    <button type="button" style={theme.ThemeBtn} onClick={@js(document.body.classList.toggle("dark"))}>Theme</button>
+                </nav>
+            </header>
+            <main style={theme.Main}>
+                <router.Outlet />
+            </main>
+        </div>
+    )
+}

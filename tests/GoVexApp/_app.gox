@@ -1,0 +1,27 @@
+mod __app__
+
+from "layouts" use { Main }
+from "pages"   use { Home, About, NotFound }
+
+app {
+    lang          = "en"
+    title         = "GoVexApp"
+    titleTemplate = "%s | GoVexApp"
+    src           = "./core"
+    static        = "./public"
+    // "none" (default), "fade", or "slide"
+    transitions   = "none"
+
+    head (
+        <link rel="icon" href="/favicon.svg" />
+        <meta name="description" content="Built with GoVex: 100% pure Go fullstack UI." />
+    )
+}
+
+routes {
+    layout Main
+
+    "/"      -> Home
+    "/about" -> About
+    _        -> NotFound
+}

@@ -1,0 +1,25 @@
+mod pages
+
+import (
+    "govex/router"
+    "govexapp/core/theme"
+)
+
+export component Home(nav *router.Nav) {
+    nav.SetTitle("Home")
+    state count = 0
+
+    return (
+        <section style={theme.Card}>
+            <h1>Welcome to GoVexApp</h1>
+            <p>Fullstack Go-First UI compiled with Vex. Edit <code>core/pages/Home.gox</code> or customize <code>core/theme/styles.go</code>.</p>
+            <div style={theme.Row}>
+                <button type="button" style={theme.Btn} onClick={() => count--}>-1</button>
+                <span>Count: <strong>{count}</strong></span>
+                <button type="button" style={theme.Btn} onClick={() => count++}>+1</button>
+                <button type="button" style={theme.GhostBtn} onClick={() => count = 0}>Reset</button>
+                <router.Link to="/about" style={theme.GhostBtn}>About page</router.Link>
+            </div>
+        </section>
+    )
+}
